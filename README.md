@@ -1,4 +1,4 @@
-# Rora AI — Text-to-SQL Dashboard
+# Rora AI — evaluated text-to-SQL prototype
 
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.109-green.svg)](https://fastapi.tiangolo.com)
@@ -11,7 +11,7 @@
 
 ![Rora AI dashboard on desktop](images/dashboard-desktop.png)
 
-> **Status: under active development.** The core flow works and is tested on the setup described in [Compatibility](#compatibility). Several parts are not verified yet (PostgreSQL, the full Docker Compose stack, real devices and browsers). See [Compatibility and limits](#compatibility-and-limits) before relying on it.
+> **Status: under active development.** The local-model text-to-SQL flow includes query validation, tests and a regression evaluation suite. Several parts are not verified yet (PostgreSQL, the full Docker Compose stack, real devices and browsers). See [Compatibility and limits](#compatibility-and-limits) before relying on it.
 
 Rora AI is a full-stack Text-to-SQL app. It runs a local language model through [Ollama](https://ollama.com), so questions and data stay on your machine and there are no per-query API costs. Parts of this codebase were written with AI assistance (Claude Code); the tests and checks described below were run before each commit.
 
