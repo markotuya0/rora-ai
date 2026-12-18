@@ -1,4 +1,4 @@
-# Rora AI — evaluated text-to-SQL prototype
+# Rora AI — local-first text-to-SQL application
 
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.109-green.svg)](https://fastapi.tiangolo.com)
@@ -11,7 +11,7 @@
 
 ![Rora AI dashboard on desktop](images/dashboard-desktop.png)
 
-> **Status: under active development.** The local-model text-to-SQL flow includes query validation, tests and a regression evaluation suite. Several parts are not verified yet (PostgreSQL, the full Docker Compose stack, real devices and browsers). See [Compatibility and limits](#compatibility-and-limits) before relying on it.
+> **Status: implemented local-first application.** The local-model text-to-SQL flow includes query validation, tests and a regression evaluation suite. Several parts are not verified yet (PostgreSQL, the full Docker Compose stack, real devices and browsers). See [Compatibility and limits](#compatibility-and-limits) before relying on it.
 
 Rora AI is a full-stack Text-to-SQL app. It runs a local language model through [Ollama](https://ollama.com), so questions and data stay on your machine and there are no per-query API costs. Parts of this codebase were written with AI assistance (Claude Code); the tests and checks described below were run before each commit.
 
@@ -522,10 +522,10 @@ See [DEPLOYMENT.md](DEPLOYMENT.md). It covers environment variables, Docker, and
 
 ## Author and license
 
-**Mark Otuya**, Full-Stack and AI Engineer
+**Mark Otuya**, AI Product Engineer (full-stack React, TypeScript & Python)
 
-- Portfolio: [markotuya.netlify.app](https://markotuya.netlify.app)
-- LinkedIn: [linkedin.com/in/mark-chukwu](https://linkedin.com/in/mark-chukwu)
+- Portfolio: [markotuya.com](https://markotuya.com)
+- LinkedIn: [linkedin.com/in/markotuya](https://www.linkedin.com/in/markotuya/)
 - GitHub: [@markotuya0](https://github.com/markotuya0)
 
 Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
